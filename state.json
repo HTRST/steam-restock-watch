@@ -1,0 +1,21 @@
+{
+  "denoms": {
+    "24": {
+      "last_notified_at": null,
+      "last_notified_state": null,
+      "pending": 0,
+      "state": "sold_out"
+    },
+    "8": {
+      "last_notified_at": null,
+      "last_notified_state": null,
+      "pending": 0,
+      "state": "sold_out"
+    }
+  },
+  "fingerprint": {
+    "sold_out_count": 11,
+    "tile_count": 11
+  },
+  "version": 1
+}

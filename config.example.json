@@ -1,0 +1,30 @@
+{
+  "watch_url": "https://easygamingportal.com/en/cards/steam-wallet-my",
+  "denoms": [8, 24],
+  "check_interval_minutes": 15,
+  "cron_utc": "*/15 * * * *",
+  "confirmations": 2,
+  "cooldown_minutes": 30,
+  "expected_tile_count": 11,
+  "max_attempts": 2,
+  "timeout_sec": 10,
+  "backoff_sec": 4,
+  "alert_on_soldout": false,
+  "alert_on_system": true,
+  "channels": ["email"],
+  "email_secrets": {
+    "SMTP_HOST": "如 smtp.qq.com / smtp.gmail.com / smtp.163.com",
+    "SMTP_PORT": "465（SSL）或 587（STARTTLS）",
+    "SMTP_USER": "发件邮箱地址",
+    "SMTP_PASS": "邮箱授权码，不是登录密码",
+    "MAIL_FROM": "发件地址，通常与 SMTP_USER 相同",
+    "MAIL_TO": "收件地址，多个用英文逗号分隔"
+  },
+  "notes": [
+    "线上方案：GitHub Actions 定时工作流，无需本地部署",
+    "公开仓库定时任务不限 minutes；私有仓库免费额度 2000 分钟/月",
+    "GitHub Actions 定时在 UTC 触发，且高峰期可能延迟数分钟",
+    "通知密钥只放 GitHub Secrets，不要写进仓库文件",
+    "本程序只做只读抓取，不提交表单、不绕过登录、不访问 /api/ 与 /_next/data"
+  ]
+}
