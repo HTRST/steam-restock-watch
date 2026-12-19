@@ -2,7 +2,7 @@ name: Steam MY restock watch
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
     inputs:
       test_notify:
@@ -35,7 +35,7 @@ jobs:
         env:
           WATCH_URL: ${{ vars.WATCH_URL || 'https://easygamingportal.com/en/cards/steam-wallet-my' }}
           WATCH_DENOMS: ${{ vars.WATCH_DENOMS || '8,24' }}
-          WATCH_CONFIRMATIONS: ${{ vars.WATCH_CONFIRMATIONS || '2' }}
+          WATCH_CONFIRMATIONS: ${{ vars.WATCH_CONFIRMATIONS || '1' }}
           WATCH_COOLDOWN_MINUTES: ${{ vars.WATCH_COOLDOWN_MINUTES || '30' }}
           WATCH_EXPECTED_TILES: ${{ vars.WATCH_EXPECTED_TILES || '11' }}
           WATCH_MAX_ATTEMPTS: ${{ vars.WATCH_MAX_ATTEMPTS || '2' }}
