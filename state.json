@@ -1,20 +1,20 @@
 {
   "denoms": {
     "24": {
-      "last_notified_at": null,
-      "last_notified_state": null,
+      "last_notified_at": "2026-12-22T10:42:11+00:00",
+      "last_notified_state": "available",
       "pending": 0,
-      "state": "sold_out"
+      "state": "available"
     },
     "8": {
-      "last_notified_at": null,
-      "last_notified_state": null,
+      "last_notified_at": "2026-12-22T10:42:11+00:00",
+      "last_notified_state": "available",
       "pending": 0,
-      "state": "sold_out"
+      "state": "available"
     }
   },
   "fingerprint": {
-    "sold_out_count": 11,
+    "sold_out_count": 0,
     "tile_count": 11
   },
   "version": 1
