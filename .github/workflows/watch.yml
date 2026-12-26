@@ -44,6 +44,12 @@ jobs:
           WATCH_ALERT_ON_SOLDOUT: ${{ vars.WATCH_ALERT_ON_SOLDOUT || '0' }}
           WATCH_ALERT_ON_SYSTEM: ${{ vars.WATCH_ALERT_ON_SYSTEM || '1' }}
           WATCH_CHANNELS: ${{ vars.WATCH_CHANNELS || 'email' }}
+          WATCH_DUITNOW: ${{ vars.WATCH_DUITNOW || '1' }}
+          WATCH_DUITNOW_URL: ${{ vars.WATCH_DUITNOW_URL || 'https://easygamingportal.com/en/account/reload' }}
+          WATCH_DUITNOW_INTERVAL_MIN: ${{ vars.WATCH_DUITNOW_INTERVAL_MIN || '15' }}
+          WATCH_ERROR_COOLDOWN_MIN: ${{ vars.WATCH_ERROR_COOLDOWN_MIN || '360' }}
+          WATCH_ALERT_ON_DUITNOW_MAINT: ${{ vars.WATCH_ALERT_ON_DUITNOW_MAINT || '0' }}
+          EGP_COOKIE: ${{ secrets.EGP_COOKIE }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
